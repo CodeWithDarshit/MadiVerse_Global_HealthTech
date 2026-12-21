@@ -1,0 +1,6 @@
+print(14+45)
+print(56-43)
+print(45*67)
+print(45/34)
+print(12%3)
+print(12**5)
